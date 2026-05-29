@@ -1,0 +1,23 @@
+# 功能概述：
+# - 该文件记录 Transformer 中英机器翻译实验的参考 conda 依赖组合。
+# - 在 `node14` 上更推荐通过 `scripts/create_node14_env.sh` 克隆已验证环境，再补充少量 Python 包。
+#
+# 输入输出说明：
+# - 输入：执行 `conda env create -f environment.yml` 或 `conda env update -f environment.yml --prune`。
+# - 输出：创建或更新一个可运行本项目的 conda 环境。
+name: Transformer
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pytorch=1.10
+  - torchvision=0.11
+  - cudatoolkit=11.3
+  - numpy
+  - matplotlib
+  - sentencepiece
+  - streamlit
+  - tqdm
+  - pyyaml
